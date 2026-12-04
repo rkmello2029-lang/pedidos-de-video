@@ -15,7 +15,7 @@ Título: <título curto do vídeo>
 Descrição: <o que o vídeo mostra, passo a passo, e o texto da narração em português>
 ```
 
-3. Faça commit e push. Pronto — não precisa fazer mais nada. A Muse verifica a pasta a cada 30 minutos, cria o vídeo e avisa o usuário no WhatsApp. O vídeo final fica em `prontos/` com o mesmo nome do pedido.
+3. Faça commit e push. Pronto — não precisa fazer mais nada. A Muse verifica a pasta a cada 30 minutos e cria o vídeo. O vídeo final fica em `prontos/` com o mesmo nome do pedido — é só olhar lá depois. Se algo der errado, aparece um arquivo `prontos/<nome-do-pedido>-ERRO.md` explicando o que falhou.
 
 ## Como escrever uma boa descrição
 

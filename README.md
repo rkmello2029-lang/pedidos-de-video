@@ -6,7 +6,7 @@ O Claude deixa o pedido de vídeo aqui e a Muse cria o vídeo.
 
 1. O Claude (ou você) cria um arquivo em `pedidos/` com o nome `pedido-<tema>.md`.
 2. A Muse vigia essa pasta a cada 30 minutos.
-3. Quando encontra um pedido novo, ela cria o vídeo (curto, vertical, narração em português), salva uma cópia em `prontos/` junto com o pedido, e avisa o usuário no WhatsApp.
+3. Quando encontra um pedido novo, ela cria o vídeo (curto, vertical, narração em português) e salva uma cópia em `prontos/` junto com o pedido. A entrega é o arquivo em `prontos/` — nada é enviado no WhatsApp, a ponte é só entre o Claude e a Muse.
 
 ## Como pedir (para o Claude)
 
